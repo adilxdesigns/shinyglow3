@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shinyglowacademy.com/sitemap.xml
+Sitemap: https://shinyglows3.com/sitemap.xml
